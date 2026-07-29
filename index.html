@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kotaro's interactive, terminal-style portfolio.">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yamasaki.app/">
+    <meta property="og:title" content="Kotaro Y. - Portfolio">
+    <meta property="og:description" content="Kotaro's interactive, terminal-style portfolio.">
+    <meta property="og:image" content="https://github.com/kotaroooooooooo/cli-portfolio/blob/main/assets/images/og.png?raw=true"> 
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="/assets/icons/favicon-96x96.png?v=1" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg?v=1" />
+    <link rel="shortcut icon" href="/assets/icons/favicon.ico?v=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=1" />
+    <link rel="manifest" href="/assets/icons/site.webmanifest?v=1" />
+    <meta name="theme-color" content="#8ae234">
+    <title>Kotaro Y. - Portfolio</title>
+    <link href="/assets/css/style.css" rel="stylesheet">
+    <script defer src="/assets/js/main.js"></script>
+  </head>
+  <body>
+    <noscript>
+      <div class="nojavascript-overlay">
+        <div class="nojavascript-terminal-alert">
+          <div class="nojavascript-alert-header">INITIALIZATION FAILED</div>
+          <div>
+            <p class="nojavascript-error-banner">ERROR: JAVASCRIPT_DISABLED</p>
+            <p>JavaScript is disabled in your browser.</p>
+            <p>This terminal requires JavaScript to complete the startup sequence.</p>
+            <p>Please enable JavaScript and reload the page.</p>
+          </div>
+        </div>
+      </div>
+    </noscript>
+    <div class="terminal-window" id="termWindow">
+      <div class="titlebar">
+        <div class="titlebar-title">kotaro@portfolio:~</div>
+      </div>
+      <div class="terminal-body" id="termBody" tabindex="0" role="application" aria-label="terminal-window">
+        <div id="output"></div>
+        <div class="prompt-line" id="liveLine">
+          <span class="ps-user">kotaro</span>
+          <span class="ps-at">@</span>
+          <span class="ps-host">portfolio</span>
+          <span class="ps-colon">:</span>
+          <span class="ps-path" id="psPath">~</span>
+          <span class="ps-dollar">$</span>
+          <div class="input-row">
+            <span id="typedText"></span>
+            <span class="fake-caret" id="caret"></span>
+          </div>
+        </div>
+      </div>
+      <div class="pager-overlay" id="pagerOverlay">
+        <div class="pager-content" id="pagerContent"></div>
+        <div class="pager-statusbar" id="pagerStatus">(press q to quit, ↑/↓ or j/k to scroll)</div>
+      </div>
+    </div>
+    <input type="text" id="hiddenInput" class="visually-hidden" autocomplete="new-password" readonly autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="terminal-input">
+  </body>
+</html>
